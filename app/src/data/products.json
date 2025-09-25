@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "name": "Brush Cutter Combo",
+    "price": 5999,
+    "img": "https://cdn-icons-png.flaticon.com/512/686/686589.png",
+    "category": "agriculture",
+    "isDeal": true
+  },
+  {
+    "id": 2,
+    "name": "Earth Auger Pro",
+    "price": 6499,
+    "img": "https://cdn-icons-png.flaticon.com/512/9147/9147919.png",
+    "category": "agriculture",
+    "isDeal": true
+  },
+  {
+    "id": 3,
+    "name": "Heavy Drill Machine",
+    "price": 4599,
+    "img": "https://cdn-icons-png.flaticon.com/512/11214/11214596.png",
+    "category": "electrical",
+    "isDeal": true
+  },
+  {
+    "id": 4,
+    "name": "Mini Welding Kit",
+    "price": 2999,
+    "img": "https://cdn-icons-png.flaticon.com/512/10612/10612564.png",
+    "category": "electrical",
+    "isDeal": false
+  },
+  {
+    "id": 5,
+    "name": "Chainsaw Eco",
+    "price": 4999,
+    "img": "https://cdn-icons-png.flaticon.com/512/9147/9147883.png",
+    "category": "agriculture",
+    "isDeal": false
+  },
+  {
+    "id": 6,
+    "name": "Leaf Blower Pro",
+    "price": 3499,
+    "img": "https://cdn-icons-png.flaticon.com/512/744/744465.png",
+    "category": "construction",
+    "isDeal": true
+  },
+  {
+    "id": 7,
+    "name": "Electric Drill 750W",
+    "price": 2499,
+    "img": "https://via.placeholder.com/150?text=Electric+Drill",
+    "category": "electrical",
+    "isDeal": false
+  },
+  {
+    "id": 8,
+    "name": "Concrete Mixer",
+    "price": 15999,
+    "img": "https://via.placeholder.com/150?text=Concrete+Mixer",
+    "category": "construction",
+    "isDeal": false
+  },
+  {
+    "id": 9,
+    "name": "Welding Machine",
+    "price": 2999,
+    "img": "https://via.placeholder.com/150?text=Welding+Machine",
+    "category": "electrical",
+    "isDeal": false
+  },
+  {
+    "id": 10,
+    "name": "Angle Grinder",
+    "price": 1999,
+    "img": "https://via.placeholder.com/150?text=Angle+Grinder",
+    "category": "electrical",
+    "isDeal": false
+  },
+  {
+    "id": 101,
+    "name": "GX35 Brush Cutter",
+    "price": 7499,
+    "img": "https://via.placeholder.com/150?text=GX35+Brush+Cutter",
+    "category": "agriculture",
+    "topSelling": true
+  },
+  {
+    "id": 102,
+    "name": "Heavy Duty Drill",
+    "price": 5299,
+    "img": "https://via.placeholder.com/150?text=Heavy+Drill",
+    "category": "construction",
+    "topSelling": true
+  },
+  {
+    "id": 103,
+    "name": "Mini Welding Kit",
+    "price": 3199,
+    "img": "https://via.placeholder.com/150?text=Welding+Kit",
+    "category": "electrical",
+    "topSelling": true
+  },
+  {
+    "id": 104,
+    "name": "Chainsaw Eco 250",
+    "price": 5899,
+    "img": "https://via.placeholder.com/150?text=Chainsaw+Eco+250",
+    "category": "agriculture",
+    "topSelling": true
+  }
+]
+
